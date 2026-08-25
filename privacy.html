@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — AI Storyteller</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; color: #2b2b2b; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e2d6; background: #1c1712; } a { color: #d9a066; } }
+  h1 { font-size: 26px; margin-top: 8px; }
+  h2 { font-size: 19px; margin-top: 28px; }
+  .lang { display: flex; gap: 8px; margin-bottom: 20px; }
+  .lang a { text-decoration: none; padding: 6px 14px; border-radius: 999px; background: #eee; color: #333; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .lang a { background: #2c241c; color: #e8e2d6; } }
+  section { display: none; }
+  section:target { display: block; }
+  section#ru { display: block; }
+  section:target ~ #ru { display: none; }
+</style>
+</head>
+<body>
+  <div class="lang"><a href="#ru">Русский</a><a href="#en">English</a></div>
+  <section id="ru"><h1>Политика конфиденциальности (Privacy Policy)</h1>
+<p><strong>Приложение:</strong> AI Storyteller / Fairytale Gardens</p>
+<p><strong>Оператор данных:</strong> Индивидуальный разработчик приложения, Россия</p>
+<p><strong>Контакт по данным:</strong> elena90373@gmail.com</p>
+<p><strong>Дата вступления в силу:</strong> 25.08.2026</p>
+<h2>1. Кто и для чего</h2>
+<p>Аккаунт создаёт <strong>взрослый</strong> (родитель/опекун). Мы обрабатываем минимум данных,</p>
+<p>нужных для работы Приложения: создания сказок, хранения библиотеки семьи, работы</p>
+<p>подписки.</p>
+<h2>2. Какие данные мы собираем</h2>
+<ul>
+<li><strong>Аккаунт взрослого:</strong> email; при входе через Google — email и идентификатор</li>
+</ul>
+<p>  Google. Пароль хранится в захешированном виде провайдером аутентификации</p>
+<p>  (Supabase); мы не видим пароль в открытом виде.</p>
+<ul>
+<li><strong>Профиль семьи и детей (вводит взрослый):</strong> имя семьи, имя ребёнка, дата</li>
+</ul>
+<p>  рождения/возраст, пол, выбранный аватар, отмеченные навыки. Эти данные нужны</p>
+<p>  для персонализации сказок. <strong>Не указывайте лишние персональные данные детей.</strong></p>
+<ul>
+<li><strong>Созданный контент:</strong> тексты сказок, иллюстрации, аудио-озвучка — хранятся,</li>
+</ul>
+<p>  чтобы вы могли к ним возвращаться.</p>
+<ul>
+<li><strong>Технические данные:</strong> журналы генерации (время, тариф, статус успех/ошибка,</li>
+</ul>
+<p>  какой сервис отработал) — для лимитов, защиты от злоупотреблений и аналитики в</p>
+<p>  агрегированном виде.</p>
+<p>Мы <strong>не</strong> собираем геолокацию, контакты, не показываем персонализированную</p>
+<p>рекламу и не продаём данные.</p>
+<h2>3. Данные детей</h2>
+<p>3.1. Приложением от имени ребёнка управляет взрослый; данные ребёнка вводит</p>
+<p>взрослый и может их изменить/удалить.</p>
+<p>3.2. Мы не просим детей самостоятельно предоставлять персональные данные и не</p>
+<p>направляем детям рекламу.</p>
+<p>3.3. Указывайте о ребёнке только необходимое (имя, возраст) — этого достаточно</p>
+<p>для сказок.</p>
+<h2>4. Где и как хранятся данные</h2>
+<p>4.1. Данные хранятся в облачной инфраструктуре <strong>Supabase</strong> (база данных и</p>
+<p>файловое хранилище). Доступ ограничен правилами безопасности (RLS): семья видит</p>
+<p>только свои данные.</p>
+<p>4.2. Секретные ключи сторонних сервисов хранятся на сервере и никогда не</p>
+<p>передаются в приложение.</p>
+<h2>5. Сторонние сервисы (суб-обработчики)</h2>
+<p>Для работы Приложения мы передаём <strong>текст запроса/сцены</strong> (без имени и контактов,</p>
+<p>без ссылки на личность ребёнка сверх необходимого) сторонним ИИ-сервисам:</p>
+<ul>
+<li><strong>Генерация текста:</strong> Groq (и, при подключении, другие LLM-провайдеры).</li>
+<li><strong>Генерация иллюстраций:</strong> Cloudflare Workers AI, Together AI, Pollinations,</li>
+</ul>
+<p>  Google (Gemini), Hugging Face — по доступности.</p>
+<ul>
+<li><strong>Озвучка (опционально):</strong> ElevenLabs / облачный синтез речи.</li>
+<li><strong>Инфраструктура/аутентификация/хранилище:</strong> Supabase.</li>
+<li><strong>Платежи и распространение:</strong> Google Play (Google).</li>
+</ul>
+<p>Каждый сервис обрабатывает данные по своей политике конфиденциальности. Мы</p>
+<p>стараемся не передавать им прямые идентификаторы личности.</p>
+<h2>6. Правовые основания (для ЕС/GDPR)</h2>
+<p>Обработка ведётся для исполнения договора (предоставление функций Приложения), на</p>
+<p>основании согласия (там, где применимо) и наших законных интересов (безопасность,</p>
+<p>предотвращение злоупотреблений).</p>
+<h2>7. Хранение и удаление</h2>
+<p>7.1. Мы храним данные, пока существует ваш аккаунт. Вы можете удалить профили</p>
+<p>детей, отдельные сказки и весь аккаунт из настроек Приложения.</p>
+<p>7.2. После удаления аккаунта связанные данные удаляются или обезличиваются в</p>
+<p>разумный срок, за исключением того, что мы обязаны хранить по закону.</p>
+<p>7.3. Служебные журналы антифлуда/лимитов хранятся короткое время и автоматически</p>
+<p>очищаются.</p>
+<h2>8. Ваши права</h2>
+<p>В зависимости от юрисдикции вы вправе: получить доступ к данным, исправить их,</p>
+<p>удалить, ограничить обработку, отозвать согласие. Обращайтесь: {privacy@ваш-домен}.</p>
+<h2>9. Безопасность</h2>
+<p>Мы применяем разумные меры: шифрование канала (HTTPS), ограничение доступа по</p>
+<p>правилам БД, хранение секретов только на сервере, ограничение частоты запросов.</p>
+<p>Абсолютной безопасности не существует, но мы стремимся минимизировать риски.</p>
+<h2>10. Изменения политики</h2>
+<p>Об изменениях мы сообщим в Приложении и обновим дату вступления в силу.</p>
+<h2>11. Контакты</h2>
+<p>Вопросы по конфиденциальности: elena90373@gmail.com.</p>
+</section>
+  <section id="en"><h1>Privacy Policy</h1>
+<p><strong>App:</strong> AI Storyteller / Fairytale Gardens</p>
+<p><strong>Data controller:</strong> Independent app developer, Russia</p>
+<p><strong>Data contact:</strong> elena90373@gmail.com</p>
+<p><strong>Effective date:</strong> 2026-08-25</p>
+<h2>1. Who and why</h2>
+<p>The account is created by an <strong>adult</strong> (parent/guardian). We process the minimum</p>
+<p>data needed to run the App: creating stories, storing the family library, and</p>
+<p>running subscriptions.</p>
+<h2>2. What data we collect</h2>
+<ul>
+<li><strong>Adult account:</strong> email; when signing in with Google — email and Google</li>
+</ul>
+<p>  identifier. The password is stored hashed by the authentication provider</p>
+<p>  (Supabase); we never see it in plain text.</p>
+<ul>
+<li><strong>Family and children profile (entered by the adult):</strong> family name, child's</li>
+</ul>
+<p>  name, date of birth/age, gender, chosen avatar, selected skills. This data is</p>
+<p>  used to personalize stories. <strong>Do not enter unnecessary personal data of children.</strong></p>
+<ul>
+<li><strong>Created content:</strong> story texts, illustrations, audio narration — stored so</li>
+</ul>
+<p>  you can return to them.</p>
+<ul>
+<li><strong>Technical data:</strong> generation logs (time, plan, success/error status, which</li>
+</ul>
+<p>  service handled it) — for limits, abuse prevention, and aggregated analytics.</p>
+<p>We do <strong>not</strong> collect location or contacts, do not show personalized ads, and do</p>
+<p>not sell data.</p>
+<h2>3. Children's data</h2>
+<p>3.1. The App is operated on the child's behalf by an adult; the child's data is</p>
+<p>entered by the adult, who can edit or delete it.</p>
+<p>3.2. We do not ask children to provide personal data themselves and do not direct</p>
+<p>advertising to children.</p>
+<p>3.3. Provide only what is necessary about a child (name, age) — that is enough for</p>
+<p>the stories.</p>
+<h2>4. Where and how data is stored</h2>
+<p>4.1. Data is stored in <strong>Supabase</strong> cloud infrastructure (database and file</p>
+<p>storage). Access is restricted by security rules (RLS): a family only sees its own</p>
+<p>data.</p>
+<p>4.2. Third-party service secret keys are kept on the server and never sent to the app.</p>
+<h2>5. Third-party services (sub-processors)</h2>
+<p>To run the App we send the <strong>request/scene text</strong> (without name or contacts, and</p>
+<p>without linking to the child's identity beyond what is necessary) to third-party</p>
+<p>AI services:</p>
+<ul>
+<li><strong>Text generation:</strong> Groq (and, if connected, other LLM providers).</li>
+<li><strong>Illustration generation:</strong> Cloudflare Workers AI, Together AI, Pollinations,</li>
+</ul>
+<p>  Google (Gemini) — subject to availability.</p>
+<ul>
+<li><strong>Narration (optional):</strong> cloud speech synthesis.</li>
+<li><strong>Infrastructure/authentication/storage:</strong> Supabase.</li>
+<li><strong>Payments and distribution:</strong> Google Play (Google).</li>
+</ul>
+<p>Each service processes data under its own privacy policy. We try not to pass them</p>
+<p>direct identity identifiers.</p>
+<h2>6. Legal bases (for the EU/GDPR)</h2>
+<p>Processing is carried out to perform the contract (providing the App's features),</p>
+<p>based on consent (where applicable) and our legitimate interests (security,</p>
+<p>abuse prevention).</p>
+<h2>7. Retention and deletion</h2>
+<p>7.1. We keep data for as long as your account exists. You can delete children's</p>
+<p>profiles, individual stories, and the entire account from the App's settings.</p>
+<p>7.2. After account deletion, related data is deleted or anonymized within a</p>
+<p>reasonable period, except for what we are required to keep by law.</p>
+<p>7.3. Rate-limit/anti-abuse service logs are kept for a short time and cleared</p>
+<p>automatically.</p>
+<h2>8. Your rights</h2>
+<p>Depending on your jurisdiction you may have the right to: access your data,</p>
+<p>correct it, delete it, restrict processing, and withdraw consent. Contact:</p>
+<p>elena90373@gmail.com.</p>
+<h2>9. Security</h2>
+<p>We apply reasonable measures: channel encryption (HTTPS), access limited by</p>
+<p>database rules, secrets stored only on the server, and request rate limiting.</p>
+<p>No security is absolute, but we strive to minimize risks.</p>
+<h2>10. Changes to this policy</h2>
+<p>We will announce changes in the App and update the effective date.</p>
+<h2>11. Contacts</h2>
+<p>Privacy questions: elena90373@gmail.com.</p>
+</section>
+</body>
+</html>
