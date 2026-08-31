@@ -5,14 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Пользовательское соглашение — AI Storyteller</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; color: #2b2b2b; background: #fff; }
-  @media (prefers-color-scheme: dark) { body { color: #e8e2d6; background: #1c1712; } a { color: #d9a066; } }
-  h1 { font-size: 26px; margin-top: 8px; }
-  h2 { font-size: 19px; margin-top: 28px; }
+  @import url('https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap');
+  :root {
+    --cream: #F7F3EB;
+    --cream-dark: #ECE0C4;
+    --white: #FFFFFF;
+    --forest: #364936;
+    --forest-dark: #1f3d29;
+    --forest-pale: #D9ECCF;
+    --terracotta: #E8915C;
+    --text: #3D3527;
+    --text-soft: #8C8270;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 18px 64px;
+    color: var(--text);
+    background: var(--cream);
+  }
+  h1 {
+    font-family: Lora, Georgia, serif;
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 1.25;
+    color: var(--forest-dark);
+    margin: 8px 0 20px;
+  }
+  h2 {
+    font-family: Lora, Georgia, serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--forest-dark);
+    margin: 0 0 6px;
+  }
+  .block {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 12px rgba(61, 53, 39, 0.06);
+  }
+  .block p { margin: 6px 0 0; }
+  .block > p:first-child, .block > h2 + p { margin-top: 0; }
+  strong { font-weight: 700; color: var(--forest-dark); }
+  ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  li { position: relative; padding-left: 18px; margin-top: 8px; }
+  li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--terracotta);
+  }
+  a { color: var(--forest-dark); }
   .lang { display: flex; gap: 8px; margin-bottom: 20px; }
-  .lang a { text-decoration: none; padding: 6px 14px; border-radius: 999px; background: #eee; color: #333; font-weight: 600; }
-  @media (prefers-color-scheme: dark) { .lang a { background: #2c241c; color: #e8e2d6; } }
+  .lang a {
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background: var(--white);
+    border: 1.5px solid var(--cream-dark);
+    color: var(--text);
+    font-weight: 600;
+    font-size: 15px;
+  }
+  .lang a:hover { background: var(--forest-pale); }
+
   section { display: none; }
   section:target { display: block; }
   section#ru { display: block; }
@@ -22,134 +89,141 @@
 <body>
   <div class="lang"><a href="#ru">Русский</a><a href="#en">English</a></div>
   <section id="ru"><h1>Пользовательское соглашение (Terms of Service)</h1>
+<div class="block">
 <p><strong>Приложение:</strong> AI Storyteller / Fairytale Gardens (далее — «Приложение»)</p>
-<p><strong>Правообладатель:</strong> Индивидуальный разработчик приложения, Россия</p>
-<p><strong>Контакт:</strong> elena90373@gmail.com</p>
-<p><strong>Дата вступления в силу:</strong> 25.08.2026</p>
+<p><strong>Правообладатель:</strong> Индивидуальный разработчик приложения, Республика Молдова</p>
+<p><strong>Контакт:</strong> aistoryteller.team@gmail.com</p>
+<p><strong>Дата вступления в силу:</strong> 31.08.2026</p>
+</div>
+<div class="block">
 <h2>1. Общие положения</h2>
-<p>1.1. Настоящее Соглашение регулирует использование Приложения. Устанавливая и</p>
-<p>используя Приложение, вы принимаете его условия. Если вы не согласны — не</p>
-<p>используйте Приложение.</p>
-<p>1.2. Приложение предназначено для родителей/законных представителей, которые</p>
-<p>создают персонализированные детские сказки для своих детей. Аккаунт создаёт и</p>
-<p>управляет им <strong>взрослый</strong>; дети пользуются Приложением под присмотром взрослого.</p>
+<p>1.1. Настоящее Соглашение регулирует использование Приложения. Устанавливая и используя Приложение, вы принимаете его условия. Если вы не согласны — не используйте Приложение.</p>
+<p>1.2. Приложение предназначено для родителей/законных представителей, которые создают персонализированные детские сказки для своих детей. Аккаунт создаёт и управляет им <strong>взрослый</strong>; дети пользуются Приложением под присмотром взрослого.</p>
+</div>
+<div class="block">
 <h2>2. Аккаунт и доступ</h2>
 <p>2.1. Для доступа нужен аккаунт (email + пароль или вход через Google).</p>
-<p>2.2. Вы отвечаете за сохранность данных для входа и за действия в рамках вашего</p>
-<p>аккаунта.</p>
-<p>2.3. Вы подтверждаете, что вам исполнилось 18 лет (или возраст совершеннолетия в</p>
-<p>вашей стране) и что вы действуете как родитель/опекун ребёнка.</p>
+<p>2.2. Вы отвечаете за сохранность данных для входа и за действия в рамках вашего аккаунта.</p>
+<p>2.3. Вы подтверждаете, что вам исполнилось 18 лет (или возраст совершеннолетия в вашей стране) и что вы действуете как родитель/опекун ребёнка.</p>
+</div>
+<div class="block">
 <h2>3. Подписки и оплата</h2>
-<p>3.1. Часть функций доступна по платной подписке (тарифы Light, Family) и разовым</p>
-<p>покупкам. Оплата проводится через <strong>Google Play Billing</strong>; договор о покупке</p>
-<p>заключается между вами и Google в соответствии с правилами Google Play.</p>
-<p>3.2. Подписка <strong>автоматически продлевается</strong> на аналогичный период, пока вы не</p>
-<p>отмените её в настройках Google Play не позднее чем за 24 часа до конца периода.</p>
-<p>3.3. <strong>Возвраты</strong> регулируются политикой Google Play. Мы не обрабатываем платежи</p>
-<p>напрямую и не храним платёжные данные.</p>
+<p>3.1. Часть функций доступна по платной подписке (тарифы Light, Family) и разовым покупкам. Оплата проводится через <strong>Google Play Billing</strong>; договор о покупке заключается между вами и Google в соответствии с правилами Google Play.</p>
+<p>3.2. Подписка <strong>автоматически продлевается</strong> на аналогичный период, пока вы не отмените её в настройках Google Play не позднее чем за 24 часа до конца периода.</p>
+<p>3.3. <strong>Возвраты</strong> регулируются политикой Google Play. Мы не обрабатываем платежи напрямую и не храним платёжные данные.</p>
 <p>3.4. Лимиты тарифов (число сказок в день, иллюстраций, озвучек и т.п.) указаны в</p>
 <p>Приложении и могут меняться; о существенных изменениях мы уведомим заранее.</p>
+</div>
+<div class="block">
 <h2>4. Как работает контент (важно)</h2>
-<p>4.1. Сказки, иллюстрации и озвучка создаются с помощью **сторонних сервисов</p>
-<p>искусственного интеллекта**. Контент генерируется автоматически и может содержать</p>
-<p>неточности; несмотря на настройки безопасности, мы не гарантируем абсолютную</p>
-<p>корректность каждого результата. <strong>Просматривайте сказки перед показом ребёнку.</strong></p>
-<p>4.2. Изображения генеративных моделей могут непреднамеренно напоминать</p>
-<p>существующие стили или персонажей. Приложение не претендует на права третьих лиц.</p>
-<p>4.3. В объёме, допустимом законом, права на созданный вами контент принадлежат</p>
-<p>вам/вашей семье для личного некоммерческого использования. Коммерческое</p>
-<p>использование сгенерированного контента не предоставляется.</p>
+<p>4.1. Сказки, иллюстрации и озвучка создаются с помощью <strong>сторонних сервисов искусственного интеллекта</strong>. Контент генерируется автоматически и может содержать неточности; несмотря на настройки безопасности, мы не гарантируем абсолютную корректность каждого результата. <strong>Просматривайте сказки перед показом ребёнку.</strong></p>
+<p>4.2. <strong>Все персонажи и события сказок вымышлены.</strong> Тексты и изображения создаются нейросетью и не описывают реальных людей. Любое сходство с реальными людьми, а также с существующими произведениями, персонажами или стилями — случайно и непреднамеренно.</p>
+<p>4.3. Мы даём моделям указание создавать оригинальные истории и не воспроизводить охраняемые произведения и персонажей. Полностью исключить совпадения технически невозможно. Если вы считаете, что сгенерированный контент нарушает ваши права, напишите на aistoryteller.team@gmail.com — мы рассмотрим обращение и удалим спорный материал.</p>
+<p>4.4. Если в поле «особые пожелания» вы просите сказку про персонажа, права на которого принадлежат третьим лицам, Приложение создаст <strong>оригинального героя</strong> со схожим настроением вместо точного воспроизведения. Вы отвечаете за то, чтобы ваши запросы не были направлены на обход чужих прав.</p>
+<p>4.5. В объёме, допустимом законом, права на созданный вами контент принадлежат вам/вашей семье для личного некоммерческого использования. Коммерческое использование сгенерированного контента не предоставляется.</p>
+</div>
+<div class="block">
 <h2>5. Допустимое использование</h2>
-<p>5.1. Запрещается: пытаться обойти лимиты, автоматизировать/массово вызывать</p>
-<p>генерацию, нагружать сервис (флуд), извлекать ключи/данные, использовать</p>
+<p>5.1. Запрещается: пытаться обойти лимиты, автоматизировать/массово вызывать генерацию, нагружать сервис (флуд), извлекать ключи/данные, использовать</p>
 <p>Приложение для незаконного или вредящего детям контента.</p>
-<p>5.2. Мы применяем технические ограничения частоты запросов и вправе приостановить</p>
-<p>доступ при злоупотреблении.</p>
+<p>5.2. Мы применяем технические ограничения частоты запросов и вправе приостановить доступ при злоупотреблении.</p>
+</div>
+<div class="block">
 <h2>6. Интеллектуальная собственность</h2>
 <p>Приложение, его код, дизайн, тексты и торговые обозначения принадлежат</p>
 <p>Правообладателю. Соглашение не передаёт прав на них, кроме права использовать</p>
 <p>Приложение по назначению.</p>
+</div>
+<div class="block">
 <h2>7. Отказ от гарантий и ограничение ответственности</h2>
-<p>7.1. Приложение предоставляется «как есть». В пределах, допустимых законом, мы не</p>
-<p>даём гарантий бесперебойности и пригодности для конкретной цели.</p>
-<p>7.2. В пределах, допустимых законом, наша совокупная ответственность ограничена</p>
-<p>суммой, уплаченной вами за подписку за последние 3 месяца.</p>
+<p>7.1. Приложение предоставляется «как есть». В пределах, допустимых законом, мы не даём гарантий бесперебойности и пригодности для конкретной цели.</p>
+<p>7.2. В пределах, допустимых законом, наша совокупная ответственность ограничена суммой, уплаченной вами за подписку за последние 3 месяца.</p>
+</div>
+<div class="block">
 <h2>8. Изменения</h2>
 <p>Мы можем обновлять Соглашение. Существенные изменения публикуются в Приложении.</p>
 <p>Продолжение использования означает принятие новой редакции.</p>
+</div>
+<div class="block">
 <h2>9. Прекращение</h2>
-<p>Вы можете прекратить использование в любой момент. Мы можем ограничить доступ при</p>
-<p>нарушении Соглашения.</p>
+<p>Вы можете прекратить использование в любой момент. Мы можем ограничить доступ при нарушении Соглашения.</p>
+</div>
+<div class="block">
 <h2>10. Право и споры</h2>
-<p>Соглашение регулируется правом Российской Федерации. Споры разрешаются в судах по</p>
-<p>месту нахождения Правообладателя, если иное не предписано императивной нормой о</p>
-<p>защите потребителей.</p>
+<p>Соглашение регулируется правом Республики Молдова. Споры разрешаются в компетентных судах Республики Молдова по месту нахождения Правообладателя, если иное не предписано императивной нормой о защите прав потребителей страны вашего постоянного проживания.</p>
+</div>
+<div class="block">
 <h2>11. Контакты</h2>
-<p>По вопросам: elena90373@gmail.com.</p>
+<p>По вопросам: aistoryteller.team@gmail.com.</p>
+</div>
 </section>
   <section id="en"><h1>Terms of Service</h1>
+<div class="block">
 <p><strong>App:</strong> AI Storyteller / Fairytale Gardens (the "App")</p>
-<p><strong>Rights holder:</strong> Independent app developer, Russia</p>
-<p><strong>Contact:</strong> elena90373@gmail.com</p>
-<p><strong>Effective date:</strong> 2026-08-25</p>
+<p><strong>Rights holder:</strong> Independent app developer, Republic of Moldova</p>
+<p><strong>Contact:</strong> aistoryteller.team@gmail.com</p>
+<p><strong>Effective date:</strong> 2026-08-31</p>
+</div>
+<div class="block">
 <h2>1. General</h2>
-<p>1.1. These Terms govern your use of the App. By installing and using the App you</p>
-<p>accept these Terms. If you do not agree, do not use the App.</p>
-<p>1.2. The App is intended for parents/legal guardians who create personalized</p>
-<p>children's stories for their children. The account is created and managed by an</p>
+<p>1.1. These Terms govern your use of the App. By installing and using the App you accept these Terms. If you do not agree, do not use the App.</p>
+<p>1.2. The App is intended for parents/legal guardians who create personalized children's stories for their children. The account is created and managed by an</p>
 <p><strong>adult</strong>; children use the App under adult supervision.</p>
+</div>
+<div class="block">
 <h2>2. Account and access</h2>
 <p>2.1. Access requires an account (email + password or Google sign-in).</p>
-<p>2.2. You are responsible for keeping your login details safe and for actions taken</p>
-<p>under your account.</p>
-<p>2.3. You confirm that you are at least 18 (or the age of majority in your country)</p>
-<p>and that you act as the child's parent/guardian.</p>
+<p>2.2. You are responsible for keeping your login details safe and for actions taken under your account.</p>
+<p>2.3. You confirm that you are at least 18 (or the age of majority in your country) and that you act as the child's parent/guardian.</p>
+</div>
+<div class="block">
 <h2>3. Subscriptions and payment</h2>
-<p>3.1. Some features require a paid subscription (Light, Family plans) and one-time</p>
-<p>purchases. Payment is processed through <strong>Google Play Billing</strong>; the purchase</p>
-<p>contract is between you and Google under the Google Play rules.</p>
+<p>3.1. Some features require a paid subscription (Light, Family plans) and one-time purchases. Payment is processed through <strong>Google Play Billing</strong>; the purchase contract is between you and Google under the Google Play rules.</p>
 <p>3.2. A subscription <strong>auto-renews</strong> for a similar period until you cancel it in</p>
 <p>Google Play settings at least 24 hours before the end of the period.</p>
-<p>3.3. <strong>Refunds</strong> are governed by Google Play policy. We do not process payments</p>
-<p>directly and do not store payment details.</p>
-<p>3.4. Plan limits (number of stories per day, illustrations, narrations, etc.) are</p>
-<p>shown in the App and may change; we will notify you in advance of material changes.</p>
+<p>3.3. <strong>Refunds</strong> are governed by Google Play policy. We do not process payments directly and do not store payment details.</p>
+<p>3.4. Plan limits (number of stories per day, illustrations, narrations, etc.) are shown in the App and may change; we will notify you in advance of material changes.</p>
+</div>
+<div class="block">
 <h2>4. How content works (important)</h2>
-<p>4.1. Stories, illustrations, and narration are created using **third-party</p>
-<p>artificial intelligence services**. Content is generated automatically and may</p>
-<p>contain inaccuracies; despite safety settings, we do not guarantee the absolute</p>
-<p>correctness of every result. <strong>Review stories before showing them to a child.</strong></p>
-<p>4.2. Generative model images may unintentionally resemble existing styles or</p>
-<p>characters. The App does not claim any third-party rights.</p>
-<p>4.3. To the extent permitted by law, rights to the content you create belong to</p>
-<p>you/your family for personal, non-commercial use. Commercial use of generated</p>
-<p>content is not granted.</p>
+<p>4.1. Stories, illustrations, and narration are created using <strong>third-party artificial intelligence services</strong>. Content is generated automatically and may contain inaccuracies; despite safety settings, we do not guarantee the absolute correctness of every result. <strong>Review stories before showing them to a child.</strong></p>
+<p>4.2. <strong>All characters and events in the stories are fictitious.</strong> Texts and images are produced by a neural network and do not describe real people. Any resemblance to real people, or to existing works, characters or styles, is coincidental and unintentional.</p>
+<p>4.3. We instruct the models to create original stories and not to reproduce protected works and characters. Eliminating coincidences entirely is technically impossible. If you believe generated content infringes your rights, write to aistoryteller.team@gmail.com — we will review the request and remove the disputed material.</p>
+<p>4.4. If in the "special wishes" field you ask for a story about a character owned by a third party, the App will create an <strong>original character</strong> with a similar spirit instead of reproducing the protected one. You are responsible for making sure your requests are not aimed at circumventing other people's rights.</p>
+<p>4.5. To the extent permitted by law, rights to the content you create belong to you/your family for personal, non-commercial use. Commercial use of generated content is not granted.</p>
+</div>
+<div class="block">
 <h2>5. Acceptable use</h2>
-<p>5.1. You may not: attempt to bypass limits, automate/mass-trigger generation,</p>
-<p>overload the service (flooding), extract keys/data, or use the App for illegal</p>
-<p>content or content harmful to children.</p>
+<p>5.1. You may not: attempt to bypass limits, automate/mass-trigger generation, overload the service (flooding), extract keys/data, or use the App for illegal content or content harmful to children.</p>
 <p>5.2. We apply technical rate limits and may suspend access in case of abuse.</p>
+</div>
+<div class="block">
 <h2>6. Intellectual property</h2>
 <p>The App, its code, design, texts, and trademarks belong to the Rights holder.</p>
 <p>These Terms do not transfer any rights to them, other than the right to use the</p>
 <p>App as intended.</p>
+</div>
+<div class="block">
 <h2>7. Disclaimer and limitation of liability</h2>
-<p>7.1. The App is provided "as is". To the extent permitted by law, we make no</p>
-<p>warranties of uninterrupted operation or fitness for a particular purpose.</p>
-<p>7.2. To the extent permitted by law, our aggregate liability is limited to the</p>
-<p>amount you paid for a subscription over the last 3 months.</p>
+<p>7.1. The App is provided "as is". To the extent permitted by law, we make no warranties of uninterrupted operation or fitness for a particular purpose.</p>
+<p>7.2. To the extent permitted by law, our aggregate liability is limited to the amount you paid for a subscription over the last 3 months.</p>
+</div>
+<div class="block">
 <h2>8. Changes</h2>
-<p>We may update these Terms. Material changes are published in the App. Continued use</p>
-<p>means acceptance of the new version.</p>
+<p>We may update these Terms. Material changes are published in the App. Continued use means acceptance of the new version.</p>
+</div>
+<div class="block">
 <h2>9. Termination</h2>
-<p>You may stop using the App at any time. We may restrict access in case of a breach</p>
-<p>of these Terms.</p>
+<p>You may stop using the App at any time. We may restrict access in case of a breach of these Terms.</p>
+</div>
+<div class="block">
 <h2>10. Law and disputes</h2>
-<p>These Terms are governed by the law of the Russian Federation. Disputes are</p>
-<p>resolved in the courts at the Rights holder's location, unless a mandatory</p>
-<p>consumer-protection rule requires otherwise.</p>
+<p>These Terms are governed by the law of the Republic of Moldova. Disputes are resolved in the competent courts of the Republic of Moldova at the Rights holder's location, unless a mandatory consumer-protection rule of your country of residence requires otherwise.</p>
+</div>
+<div class="block">
 <h2>11. Contacts</h2>
-<p>Questions: elena90373@gmail.com.</p>
+<p>Questions: aistoryteller.team@gmail.com.</p>
+</div>
 </section>
 </body>
 </html>
